@@ -88,7 +88,9 @@ hbctl receiver start --type udp --port 7004
 
 ## Getting Started
 
-For setup and usage documentation, see the project wiki:
+Follow the [Quick Start guide](./docs/Quick-Start.md) to install `hbctl`, configure secrets and start Herringbone Core locally.
+
+For more documentation, see the project wiki:
 
 https://github.com/herringbonedev/Herringbone/wiki
 
